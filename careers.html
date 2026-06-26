@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Careers — Dogs & Cats Online</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --purple: #7c3aed; --deep-purple: #4c1d95; --navy: #0f172a;
+      --white: #ffffff; --gray: #94a3b8;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--navy); color: var(--white); overflow-x: hidden;
+    }
+
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 1.25rem 2.5rem; position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(15,23,42,0.9); backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .logo { font-size: 1rem; font-weight: 700; letter-spacing: -0.02em; text-decoration: none; color: var(--white); }
+    .logo span { color: var(--purple); }
+    .nav-cta {
+      background: var(--purple); color: var(--white);
+      padding: .55rem 1.3rem; border-radius: 999px; font-weight: 700;
+      font-size: 0.875rem; text-decoration: none; box-shadow: 0 0 20px rgba(124,58,237,.4);
+    }
+
+    .hero {
+      text-align: center; padding: 10rem 2rem 4rem;
+      background: radial-gradient(ellipse at 50% 0%, rgba(124,58,237,0.25) 0%, transparent 60%);
+    }
+    .hero h1 {
+      font-size: clamp(2.5rem, 7vw, 4.5rem); font-weight: 800; line-height: 1.1;
+      background: linear-gradient(135deg, #a78bfa, #60a5fa, #c084fc);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+    .hero p { color: var(--gray); margin-top: 1rem; font-size: 1.05rem; max-width: 500px; margin-left: auto; margin-right: auto; line-height: 1.6; }
+
+    .roles { max-width: 720px; margin: 0 auto; padding: 1rem 2rem 6rem; }
+    .dept-label {
+      font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.15em;
+      color: var(--gray); margin-top: 2.5rem; margin-bottom: 0.75rem;
+      padding-bottom: 0.75rem; border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .role {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1.1rem 0; border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .role-info h3 { font-size: 1.1rem; font-weight: 600; margin: 0 0 0.2rem; }
+    .role-info p { font-size: 0.8rem; color: var(--gray); margin: 0; }
+    .role-apply {
+      background: var(--purple); color: var(--white); text-decoration: none;
+      padding: 0.5rem 1.3rem; border-radius: 999px; font-size: 0.82rem;
+      font-weight: 700; white-space: nowrap; transition: opacity 0.2s;
+      box-shadow: 0 0 15px rgba(124,58,237,0.3);
+    }
+    .role-apply:hover { opacity: 0.8; }
+
+    .fine-print { text-align: center; color: rgba(255,255,255,0.25); font-size: 0.72rem; padding: 0 2rem 3rem; max-width: 600px; margin: 0 auto; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">dogs<span>&</span>cats<span>.online</span></a>
+  <a href="careers.html" class="nav-cta">Careers</a>
+</nav>
+
+<section class="hero">
+  <h1>Come fetch your<br>future.</h1>
+  <p>We're building the agentic layer for the animal kingdom. These are real roles with real salaries. The pets are also compensated. Their lawyers are still reviewing.</p>
+</section>
+
+<div class="roles">
+  <div class="dept-label">Engineering</div>
+  <div class="role">
+    <div class="role-info">
+      <h3>Full-Stack Engineer</h3>
+      <p>Build AI agents for pets. Your stand-up partner may be a golden retriever. He does not stand up.</p>
+    </div>
+    <a href="https://uwblueprint.org/build" class="role-apply">Apply →</a>
+  </div>
+  <div class="role">
+    <div class="role-info">
+      <h3>ML Engineer</h3>
+      <p>Train models on animal behavior data. The cats refuse to participate. We respect their boundaries.</p>
+    </div>
+    <a href="https://uwblueprint.org/build" class="role-apply">Apply →</a>
+  </div>
+  <div class="role">
+    <div class="role-info">
+      <h3>Platform Engineer</h3>
+      <p>Scale infrastructure to serve 38 humans and 12 dogs. The dogs generate 90% of the traffic.</p>
+    </div>
+    <a href="https://uwblueprint.org/build" class="role-apply">Apply →</a>
+  </div>
+
+  <div class="dept-label">Product Design</div>
+  <div class="role">
+    <div class="role-info">
+      <h3>Product Designer</h3>
+      <p>Design interfaces for both humans and animals. Accessibility testing includes paws.</p>
+    </div>
+    <a href="https://uwblueprint.org/build" class="role-apply">Apply →</a>
+  </div>
+  <div class="role">
+    <div class="role-info">
+      <h3>UX Researcher</h3>
+      <p>Conduct user research. Some users bark. Some users knock things off tables. Adapt accordingly.</p>
+    </div>
+    <a href="https://uwblueprint.org/build" class="role-apply">Apply →</a>
+  </div>
+
+  <div class="dept-label">Community & Content</div>
+  <div class="role">
+    <div class="role-info">
+      <h3>Community Manager</h3>
+      <p>Build a community of pet AI enthusiasts. Moderate debates between dog people and cat people.</p>
+    </div>
+    <a href="https://uwblueprint.org/build" class="role-apply">Apply →</a>
+  </div>
+  <div class="role">
+    <div class="role-info">
+      <h3>Content Strategist</h3>
+      <p>Write about agentic pet intelligence without laughing. We have not yet achieved this internally.</p>
+    </div>
+    <a href="https://uwblueprint.org/build" class="role-apply">Apply →</a>
+  </div>
+</div>
+
+<p class="fine-print">We offer competitive salaries, full benefits, and a pet-friendly office. The pets are also compensated. Their lawyers are still reviewing the offer letter. SOC 2 Type II (dogs only).</p>
+
+</body>
+</html>
